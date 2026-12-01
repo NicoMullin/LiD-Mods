@@ -56,7 +56,7 @@ Left alone on purpose:
 Automatic. Untick it and save: `BrgGame.upk` goes back to its own copy and the
 prices go back to stock.
 
-## Built for game 5.0.6.0.0 - 1.93
+## Built for game 5.0.7.0.0 - 1.94
 
 ## Credit
 
