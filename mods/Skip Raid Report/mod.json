@@ -12,7 +12,7 @@
     "report",
     "game-files"
   ],
-  "game_version": ["5.0.7.0.0 - 1.94"],
+  "game_version": ["5.0.7.0.0 - 1.94", "5.0.8.0.0 - 1.95"],
   "requires": [],
   "conflicts_with": [],
   "requires_check_off": [
